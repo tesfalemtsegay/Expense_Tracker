@@ -1,0 +1,15 @@
+{
+  "name": "expenses-tracker",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Full-stack Expense Tracker (NestJS + React)",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run start:dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down",
+    "prisma:migrate": "npm --prefix backend run prisma:migrate"
+  }
+}
